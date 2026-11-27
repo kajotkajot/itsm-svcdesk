@@ -1,6 +1,6 @@
 ---
 lab5_triage:
-  image: "TODO: ghcr.io/kajotkajot/itsm-svcdesk@sha256:<image-job-digest>"
+  image: "ghcr.io/kajotkajot/itsm-svcdesk@sha256:655cc5d9d5582502b68062cd6a8b5f230056f5922e8e9804e48a6b7fb9d4dd6a"
   sarif_receipt: "TODO: issue number of the sarif receipt"
 ---
 
